@@ -1,7 +1,7 @@
 # Phishing URL Detection with Deep Learning
 
 DLC — Deep Learning in Cybersecurity, Astana IT University (2026–2027)
-Author: **Sanzhar Mustafin**
+Team: **Sanzhar Mustafin, Olzhas Daikenov**
 
 Detecting phishing URLs with a PyTorch MLP (residual block), compared with Logistic Regression and Gradient Boosting on the **PhiUSIIL Phishing URL Dataset** (UCI id 967, 235,795 URLs).
 
